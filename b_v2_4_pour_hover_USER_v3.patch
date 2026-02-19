@@ -1,0 +1,379 @@
+diff --git a/docs/v2/index.html b/docs/v2/index.html
+index 623a8a3..1dc8177 100644
+--- a/docs/v2/index.html
++++ b/docs/v2/index.html
+@@ -1 +1,26 @@
+-<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bharath Kumar Konderi — Data Engineer</title><meta name="description" content="{tagline}"><link rel="stylesheet" href="./styles.css"></head> <body> <div class="bg"> <div class="bg__mesh" aria-hidden="true"></div> <div class="bg__noise" aria-hidden="true"></div> </div> <header class="topbar"> <div class="container topbar__inner"> <div class="brand"> <div class="brand__dot" aria-hidden="true"></div> <div class="brand__text">Bharath Kumar Konderi</div> </div> <nav class="nav"> <a href="#work">Work</a> <a href="#skills">Skills</a> <a href="#contact">Contact</a> </nav> </div> </header> <main> <section class="hero"> <div class="container hero__grid"> <div class="hero__left"> <div class="pill">Data Engineer • Bengaluru, India</div> <h1 class="hero__title"> <span class="hero__titleLine">Bharath Kumar Konderi</span> <span class="hero__titleGlow" aria-hidden="true">Bharath Kumar Konderi</span> </h1> <p class="hero__tagline">Transforming data into insights with scalable pipelines, automation, and cloud-native architectures.</p> <div class="hero__cta"> <a class="btn btn--primary" href="#work">View Work</a> <a class="btn btn--ghost" href="/Bharath_Kumar_Konderi_CV_2025.pdf" target="_blank" rel="noreferrer">Resume</a> </div> <div class="hero__links"> <a class="link" href="https://konderibharathkumar.github.io/b/" target="_blank" rel="noreferrer"> Portfolio (current) <span class="link__arrow" aria-hidden="true">↗</span> </a><a class="link" href="https://github.com/konderibharathkumar" target="_blank" rel="noreferrer"> GitHub <span class="link__arrow" aria-hidden="true">↗</span> </a><a class="link" href="mailto:bharthkumar.konderi@gmail.com"> Email <span class="link__arrow" aria-hidden="true">↗</span> </a> </div> </div> <aside class="hero__right"> <div class="card card--glass"> <div class="card__title">Quick Highlights</div> <div class="stats"> <div class="stat"> <div class="stat__k">Experience</div> <div class="stat__v">4+ yrs</div> </div><div class="stat"> <div class="stat__k">Core</div> <div class="stat__v">Snowflake • Matillion • Python</div> </div><div class="stat"> <div class="stat__k">Focus</div> <div class="stat__v">ETL • DQ • Automation</div> </div> </div> </div> <div class="card card--glass card--stack"> <div class="card__title">Core Technologies</div> <div class="chips"> <span class="chip">Snowflake</span><span class="chip">Matillion</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Oracle Fusion/EBS</span><span class="chip">AWS S3</span><span class="chip">ServiceNow</span><span class="chip">PostgreSQL</span> </div> </div> </aside> </div> </section> <section id="work" class="section"> <div class="container"> <div class="section__head"> <h2 class="h2">Selected Work</h2> <p class="muted">High-signal projects — concise, recruiter-friendly, and measurable.</p> </div> <div class="grid"> <article class="project card card--glass"> <div class="project__top"> <h3 class="h3">Cloud Data Pipeline</h3> </div> <p class="project__desc">Designed and implemented scalable ETL pipelines using Matillion and Snowflake for enterprise data processing.</p> <div class="chips chips--tight"> <span class="chip chip--soft">Snowflake</span><span class="chip chip--soft">Matillion</span><span class="chip chip--soft">Python</span><span class="chip chip--soft">SQL</span> </div> </article><article class="project card card--glass"> <div class="project__top"> <h3 class="h3">Data Quality Framework</h3> </div> <p class="project__desc">Built data quality monitoring with automated alerts and remediation workflows across systems.</p> <div class="chips chips--tight"> <span class="chip chip--soft">Python</span><span class="chip chip--soft">Matillion</span><span class="chip chip--soft">PostgreSQL</span><span class="chip chip--soft">Power BI</span> </div> </article> </div> </div> </section> <section id="skills" class="section"> <div class="container"> <div class="section__head"> <h2 class="h2">Skills Snapshot</h2> <p class="muted">A clean scan of the tools I ship with in production pipelines.</p> </div> <div class="card card--glass"> <div class="chips"> <span class="chip">Snowflake</span><span class="chip">Matillion</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Oracle Fusion/EBS</span><span class="chip">AWS S3</span><span class="chip">ServiceNow</span><span class="chip">PostgreSQL</span> </div> </div> </div> </section> <section id="contact" class="section section--tight"> <div class="container"> <div class="cta card card--glass"> <div> <h2 class="h2">Let’s build something reliable.</h2> <p class="muted">If you’re hiring for Data Engineering / Analytics Engineering, I’m ready.</p> </div> <div class="cta__actions"> <a class="btn btn--primary" href="mailto:bharthkumar.konderi@gmail.com">Email</a> <a class="btn btn--ghost" href="https://github.com/konderibharathkumar" target="_blank" rel="noreferrer">GitHub</a> </div> </div> <footer class="footer"> <div class="muted">© 2026 Bharath Kumar Konderi. Built for GitHub Pages.</div> </footer> </div> </section> </main> <script type="module">const o=document.querySelectorAll(".card, .hero__titleLine, .hero__tagline, .pill"),r=new IntersectionObserver(e=>{for(const t of e)t.isIntersecting&&(t.target.classList.add("reveal"),r.unobserve(t.target))},{threshold:.12});o.forEach(e=>r.observe(e));</script> </body> </html>
+\ No newline at end of file
++<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bharath Kumar Konderi — Data Engineer</title><meta name="description" content="{tagline}"><link rel="stylesheet" href="./styles.css"></head> <body> <div class="bg"> <div class="bg__mesh" aria-hidden="true"></div> <div class="bg__noise" aria-hidden="true"></div> </div> <header class="topbar"> <div class="container topbar__inner"> <div class="brand"> <div class="brand__dot" aria-hidden="true"></div> <div class="brand__text">Bharath Kumar Konderi</div> </div> <nav class="nav"> <a href="#work">Work</a> <a href="#skills">Skills</a> <a href="#contact">Contact</a> </nav> </div> </header> <main> <section class="hero"> <div class="container hero__grid"> <div class="hero__left"> <div class="pill">Data Engineer • Bengaluru, India</div> <h1 class="hero__title"> <span class="hero__titleLine">Bharath Kumar Konderi</span> <span class="hero__titleGlow" aria-hidden="true">Bharath Kumar Konderi</span> </h1> <p class="hero__tagline">Transforming data into insights with scalable pipelines, automation, and cloud-native architectures.</p> <div class="hero__cta"> <a class="btn btn--primary" href="#work">View Work</a> <a class="btn btn--ghost" href="/Bharath_Kumar_Konderi_CV_2025.pdf" target="_blank" rel="noreferrer">Resume</a> </div> <div class="hero__links"> <a class="link" href="https://konderibharathkumar.github.io/b/" target="_blank" rel="noreferrer"> Portfolio (current) <span class="link__arrow" aria-hidden="true">↗</span> </a><a class="link" href="https://github.com/konderibharathkumar" target="_blank" rel="noreferrer"> GitHub <span class="link__arrow" aria-hidden="true">↗</span> </a><a class="link" href="mailto:bharthkumar.konderi@gmail.com"> Email <span class="link__arrow" aria-hidden="true">↗</span> </a> </div> </div> <aside class="hero__right"> <div class="card card--glass"> <div class="card__title">Quick Highlights</div> <div class="stats"> <div class="stat"> <div class="stat__k">Experience</div> <div class="stat__v">4+ yrs</div> </div><div class="stat"> <div class="stat__k">Core</div> <div class="stat__v">Snowflake • Matillion • Python</div> </div><div class="stat"> <div class="stat__k">Focus</div> <div class="stat__v">ETL • DQ • Automation</div> </div> </div> </div> <div class="card card--glass card--stack"> <div class="card__title">Core Technologies</div> <div class="chips"> <span class="chip">Snowflake</span><span class="chip">Matillion</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Oracle Fusion/EBS</span><span class="chip">AWS S3</span><span class="chip">ServiceNow</span><span class="chip">PostgreSQL</span> </div> </div> </aside> </div> </section> <section id="work" class="section"> <div class="container"> <div class="section__head"> <h2 class="h2">Selected Work</h2> <p class="muted">High-signal projects — concise, recruiter-friendly, and measurable.</p> </div> <div class="grid"> <article class="project card card--glass"> <div class="project__top"> <h3 class="h3">Cloud Data Pipeline</h3> </div> <p class="project__desc">Designed and implemented scalable ETL pipelines using Matillion and Snowflake for enterprise data processing.</p> <div class="chips chips--tight"> <span class="chip chip--soft">Snowflake</span><span class="chip chip--soft">Matillion</span><span class="chip chip--soft">Python</span><span class="chip chip--soft">SQL</span> </div> </article><article class="project card card--glass"> <div class="project__top"> <h3 class="h3">Data Quality Framework</h3> </div> <p class="project__desc">Built data quality monitoring with automated alerts and remediation workflows across systems.</p> <div class="chips chips--tight"> <span class="chip chip--soft">Python</span><span class="chip chip--soft">Matillion</span><span class="chip chip--soft">PostgreSQL</span><span class="chip chip--soft">Power BI</span> </div> </article> </div> </div> </section> <section id="skills" class="section"> <div class="container"> <div class="section__head"> <h2 class="h2">Skills Snapshot</h2> <p class="muted">A clean scan of the tools I ship with in production pipelines.</p> </div> <div class="card card--glass"> <div class="chips"> <span class="chip">Snowflake</span><span class="chip">Matillion</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Oracle Fusion/EBS</span><span class="chip">AWS S3</span><span class="chip">ServiceNow</span><span class="chip">PostgreSQL</span> </div> </div> </div> </section> <section id="contact" class="section section--tight"> <div class="container"> <div class="cta card card--glass"> <div> <h2 class="h2">Let’s build something reliable.</h2> <p class="muted">If you’re hiring for Data Engineering / Analytics Engineering, I’m ready.</p> </div> <div class="cta__actions"> <a class="btn btn--primary" href="mailto:bharthkumar.konderi@gmail.com">Email</a> <a class="btn btn--ghost" href="https://github.com/konderibharathkumar" target="_blank" rel="noreferrer">GitHub</a> </div> </div> <footer class="footer"> <div class="muted">© 2026 Bharath Kumar Konderi. Built for GitHub Pages.</div> </footer> </div> </section> </main> <script type="module">
++  // Cursor-follow "pour" glow
++  const pourEls = document.querySelectorAll(".card, .btn, .project");
++  pourEls.forEach((el) => {
++    el.classList.add("pour");
++    el.addEventListener("pointermove", (e) => {
++      const r = el.getBoundingClientRect();
++      const x = ((e.clientX - r.left) / r.width) * 100;
++      const y = ((e.clientY - r.top) / r.height) * 100;
++      el.style.setProperty("--mx", x.toFixed(2) + "%");
++      el.style.setProperty("--my", y.toFixed(2) + "%");
++    });
++  });
++
++  // reveal-on-scroll
++  const o = document.querySelectorAll(".card, .hero__titleLine, .hero__tagline, .pill");
++  const r = new IntersectionObserver((entries) => {
++    for (const t of entries) {
++      if (t.isIntersecting) {
++        t.target.classList.add("reveal");
++        r.unobserve(t.target);
++      }
++    }
++  }, { threshold: .12 });
++  o.forEach((e) => r.observe(e));
++</script> </body> </html>
+\ No newline at end of file
+diff --git a/docs/v2/styles.css b/docs/v2/styles.css
+index ca9e450..17cb4c1 100644
+--- a/docs/v2/styles.css
++++ b/docs/v2/styles.css
+@@ -1,157 +1,183 @@
+-/* Apple-ish, minimal, premium. No frameworks. */
+-:root{
+-  --bg0:#070A12;
+-  --bg1:#0B1022;
+-  --card: rgba(255,255,255,.06);
+-  --card2: rgba(255,255,255,.10);
+-  --border: rgba(255,255,255,.10);
+-  --text: rgba(255,255,255,.92);
+-  --muted: rgba(255,255,255,.68);
+-  --muted2: rgba(255,255,255,.52);
+-  --glow1:#7C3AED;
+-  --glow2:#22D3EE;
+-  --glow3:#F472B6;
+-}
+-*{box-sizing:border-box}
+-html,body{height:100%}
+-body{
+-  margin:0;
+-  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+-  color:var(--text);
+-  background: radial-gradient(1200px 800px at 20% 10%, rgba(124,58,237,.22), transparent 55%),
+-              radial-gradient(1000px 700px at 85% 15%, rgba(34,211,238,.18), transparent 55%),
+-              radial-gradient(900px 650px at 70% 80%, rgba(244,114,182,.12), transparent 55%),
+-              linear-gradient(180deg, var(--bg0), var(--bg1));
+-  overflow-x:hidden;
+-}
+-
+-.bg{position:fixed; inset:0; pointer-events:none; z-index:-1}
+-.bg__mesh{position:absolute; inset:-20%;
+-  background:
+-    radial-gradient(circle at 20% 30%, rgba(124,58,237,.35), transparent 42%),
+-    radial-gradient(circle at 85% 25%, rgba(34,211,238,.25), transparent 42%),
+-    radial-gradient(circle at 65% 85%, rgba(244,114,182,.22), transparent 45%);
+-  filter: blur(40px);
+-  transform: translateZ(0);
+-  animation: floatMesh 14s ease-in-out infinite;
+-}
+-.bg__noise{position:absolute; inset:0; opacity:.045;
+-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E");
+-  mix-blend-mode: overlay;
+-}
+-@keyframes floatMesh{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(-2.5%,1.8%,0) scale(1.03)}}
+-
+-.container{max-width:1100px; margin:0 auto; padding:0 20px}
+-
+-.topbar{position:sticky; top:0; backdrop-filter: blur(14px); background: rgba(5,8,16,.45); border-bottom:1px solid var(--border); z-index:10}
+-.topbar__inner{display:flex; align-items:center; justify-content:space-between; height:64px}
+-.brand{display:flex; align-items:center; gap:10px}
+-.brand__dot{width:10px; height:10px; border-radius:999px;
+-  background: linear-gradient(135deg, var(--glow2), var(--glow1));
+-  box-shadow: 0 0 20px rgba(124,58,237,.45);
+-}
+-.brand__text{font-weight:650; letter-spacing:.2px}
+-.nav{display:flex; gap:18px}
+-.nav a{color:var(--muted); text-decoration:none; font-size:14px; padding:8px 10px; border-radius:10px; transition:all .18s ease}
+-.nav a:hover{color:var(--text); background: rgba(255,255,255,.06)}
+-
+-.hero{padding:62px 0 28px}
+-.hero__grid{display:grid; grid-template-columns: 1.5fr 1fr; gap:18px; align-items:start}
+-@media (max-width: 900px){.hero__grid{grid-template-columns:1fr;}}
+-
+-.pill{display:inline-flex; gap:8px; align-items:center;
+-  padding:10px 12px; border-radius:999px; border:1px solid var(--border);
+-  background: rgba(255,255,255,.05);
+-  color:var(--muted);
+-  font-size:13px;
+-  opacity:0; transform: translateY(10px);
+-}
+-
+-.hero__title{position:relative; margin:18px 0 10px; line-height:1.04}
+-.hero__titleLine{display:block; font-size:54px; letter-spacing:-1.2px; font-weight:800;
+-  opacity:0; transform: translateY(14px);
+-}
+-.hero__titleGlow{position:absolute; inset:auto 0 -10px 0; font-size:54px; letter-spacing:-1.2px; font-weight:800;
+-  color: transparent;
+-  background: linear-gradient(135deg, rgba(34,211,238,.95), rgba(124,58,237,.95), rgba(244,114,182,.85));
+-  -webkit-background-clip:text; background-clip:text;
+-  filter: blur(18px); opacity:.22; pointer-events:none;
+-}
+-@media (max-width: 520px){.hero__titleLine,.hero__titleGlow{font-size:38px}}
+-
+-.hero__tagline{max-width:56ch; color:var(--muted); font-size:16px; line-height:1.6;
+-  opacity:0; transform: translateY(14px);
+-}
+-
+-.hero__cta{display:flex; gap:12px; margin:18px 0 14px; flex-wrap:wrap}
+-.btn{display:inline-flex; align-items:center; justify-content:center; gap:10px;
+-  padding:11px 14px; border-radius:14px; border:1px solid var(--border);
+-  text-decoration:none; color:var(--text);
+-  background: rgba(255,255,255,.05);
+-  transition: transform .18s ease, background .18s ease, border-color .18s ease;
+-}
+-.btn:hover{transform: translateY(-1px); background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.16)}
+-.btn--primary{border-color: rgba(34,211,238,.30);
+-  background: linear-gradient(135deg, rgba(34,211,238,.22), rgba(124,58,237,.20));
+-  box-shadow: 0 0 0 1px rgba(34,211,238,.10) inset, 0 12px 40px rgba(0,0,0,.35);
+-}
+-.btn--primary:hover{border-color: rgba(34,211,238,.45)}
+-.btn--ghost{background: rgba(255,255,255,.03)}
+-
+-.hero__links{display:flex; gap:14px; flex-wrap:wrap; margin-top:6px}
+-.link{color:var(--muted); text-decoration:none; font-size:13px; padding:8px 10px; border-radius:12px; border:1px solid transparent}
+-.link:hover{color:var(--text); border-color: rgba(255,255,255,.10); background: rgba(255,255,255,.04)}
+-.link__arrow{opacity:.75; margin-left:3px}
+-
+-.card{border:1px solid var(--border); border-radius:18px; padding:16px; background: rgba(255,255,255,.04);
+-  box-shadow: 0 20px 60px rgba(0,0,0,.35);
+-  opacity:0; transform: translateY(14px);
+-}
+-.card--glass{backdrop-filter: blur(14px)}
+-.card--stack{margin-top:12px}
+-.card__title{font-size:13px; color:var(--muted2); text-transform:uppercase; letter-spacing:.12em; margin-bottom:10px}
+-
+-.stats{display:grid; gap:10px}
+-.stat{display:flex; justify-content:space-between; gap:14px; padding:10px 12px; border-radius:14px; background: rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08)}
+-.stat__k{color:var(--muted); font-size:13px}
+-.stat__v{font-weight:700; letter-spacing:.2px;
+-  background: linear-gradient(135deg, rgba(34,211,238,.95), rgba(124,58,237,.95));
+-  -webkit-background-clip:text; background-clip:text; color:transparent;
+-}
+-
+-.section{padding:42px 0}
+-.section--tight{padding:28px 0 52px}
+-.section__head{display:flex; justify-content:space-between; gap:20px; align-items:end; margin-bottom:18px; flex-wrap:wrap}
+-.h2{margin:0; font-size:22px; letter-spacing:-.2px}
+-.h3{margin:0; font-size:16px; letter-spacing:-.2px}
+-.muted{color:var(--muted); margin:0}
+-
+-.grid{display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap:14px}
+-@media (max-width: 900px){.grid{grid-template-columns:1fr}}
+-
+-.project{transition: transform .22s ease, border-color .22s ease, background .22s ease}
+-.project:hover{transform: translateY(-3px); border-color: rgba(255,255,255,.18); background: rgba(255,255,255,.06)}
+-.project__desc{margin:10px 0 12px; color:var(--muted); line-height:1.6; font-size:14px}
+-
+-.chips{display:flex; flex-wrap:wrap; gap:8px}
+-.chips--tight{gap:6px}
+-.chip{display:inline-flex; padding:7px 10px; border-radius:999px; border:1px solid rgba(255,255,255,.10);
+-  background: rgba(255,255,255,.04); color:var(--muted); font-size:12px; letter-spacing:.1px}
+-.chip--soft{border-color: rgba(34,211,238,.20); background: rgba(34,211,238,.06)}
+-
+-.cta{display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap}
+-.cta__actions{display:flex; gap:12px; flex-wrap:wrap}
+-.footer{margin-top:16px; padding-top:10px; border-top:1px solid rgba(255,255,255,.08)}
+-
+-/* reveal */
+-.reveal{opacity:1 !important; transform: translateY(0) !important; transition: opacity .55s ease, transform .55s cubic-bezier(.2,.9,.2,1)}
+-.hero__titleLine.reveal{transition-delay:.04s}
+-.hero__tagline.reveal{transition-delay:.10s}
+-.pill.reveal{transition-delay:.02s}
+-.card.reveal{transition-delay:.08s}
+-
+-@media (prefers-reduced-motion: reduce){
+-  .bg__mesh{animation:none}
+-  .btn,.project{transition:none}
+-  .reveal{transition:none}
+-}
++/* Apple-ish, minimal, premium. No frameworks. */
++:root{
++  --bg0:#070A12;
++  --bg1:#0B1022;
++  --card: rgba(255,255,255,.06);
++  --card2: rgba(255,255,255,.10);
++  --border: rgba(255,255,255,.10);
++  --text: rgba(255,255,255,.92);
++  --muted: rgba(255,255,255,.68);
++  --muted2: rgba(255,255,255,.52);
++  --glow1:#7C3AED;
++  --glow2:#22D3EE;
++  --glow3:#F472B6;
++}
++*{box-sizing:border-box}
++html,body{height:100%}
++body{
++  margin:0;
++  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
++  color:var(--text);
++  background: radial-gradient(1200px 800px at 20% 10%, rgba(124,58,237,.22), transparent 55%),
++              radial-gradient(1000px 700px at 85% 15%, rgba(34,211,238,.18), transparent 55%),
++              radial-gradient(900px 650px at 70% 80%, rgba(244,114,182,.12), transparent 55%),
++              linear-gradient(180deg, var(--bg0), var(--bg1));
++  overflow-x:hidden;
++}
++
++.bg{position:fixed; inset:0; pointer-events:none; z-index:-1}
++.bg__mesh{position:absolute; inset:-20%;
++  background:
++    radial-gradient(circle at 20% 30%, rgba(124,58,237,.35), transparent 42%),
++    radial-gradient(circle at 85% 25%, rgba(34,211,238,.25), transparent 42%),
++    radial-gradient(circle at 65% 85%, rgba(244,114,182,.22), transparent 45%);
++  filter: blur(40px);
++  transform: translateZ(0);
++  animation: floatMesh 14s ease-in-out infinite;
++}
++.bg__noise{position:absolute; inset:0; opacity:.045;
++  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E");
++  mix-blend-mode: overlay;
++}
++@keyframes floatMesh{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(-2.5%,1.8%,0) scale(1.03)}}
++
++.container{max-width:1100px; margin:0 auto; padding:0 20px}
++
++.topbar{position:sticky; top:0; backdrop-filter: blur(14px); background: rgba(5,8,16,.45); border-bottom:1px solid var(--border); z-index:10}
++.topbar__inner{display:flex; align-items:center; justify-content:space-between; height:64px}
++.brand{display:flex; align-items:center; gap:10px}
++.brand__dot{width:10px; height:10px; border-radius:999px;
++  background: linear-gradient(135deg, var(--glow2), var(--glow1));
++  box-shadow: 0 0 20px rgba(124,58,237,.45);
++}
++.brand__text{font-weight:650; letter-spacing:.2px}
++.nav{display:flex; gap:18px}
++.nav a{color:var(--muted); text-decoration:none; font-size:14px; padding:8px 10px; border-radius:10px; transition:all .18s ease}
++.nav a:hover{color:var(--text); background: rgba(255,255,255,.06)}
++
++.hero{padding:62px 0 28px}
++.hero__grid{display:grid; grid-template-columns: 1.5fr 1fr; gap:18px; align-items:start}
++@media (max-width: 900px){.hero__grid{grid-template-columns:1fr;}}
++
++.pill{display:inline-flex; gap:8px; align-items:center;
++  padding:10px 12px; border-radius:999px; border:1px solid var(--border);
++  background: rgba(255,255,255,.05);
++  color:var(--muted);
++  font-size:13px;
++  opacity:0; transform: translateY(10px);
++}
++
++.hero__title{position:relative; margin:18px 0 10px; line-height:1.04}
++.hero__titleLine{display:block; font-size:54px; letter-spacing:-1.2px; font-weight:800;
++  opacity:0; transform: translateY(14px);
++}
++.hero__titleGlow{position:absolute; inset:auto 0 -10px 0; font-size:54px; letter-spacing:-1.2px; font-weight:800;
++  color: transparent;
++  background: linear-gradient(135deg, rgba(34,211,238,.95), rgba(124,58,237,.95), rgba(244,114,182,.85));
++  -webkit-background-clip:text; background-clip:text;
++  filter: blur(18px); opacity:.22; pointer-events:none;
++}
++@media (max-width: 520px){.hero__titleLine,.hero__titleGlow{font-size:38px}}
++
++.hero__tagline{max-width:56ch; color:var(--muted); font-size:16px; line-height:1.6;
++  opacity:0; transform: translateY(14px);
++}
++
++.hero__cta{display:flex; gap:12px; margin:18px 0 14px; flex-wrap:wrap}
++.btn{display:inline-flex; align-items:center; justify-content:center; gap:10px;
++  padding:11px 14px; border-radius:14px; border:1px solid var(--border);
++  text-decoration:none; color:var(--text);
++  background: rgba(255,255,255,.05);
++  transition: transform .18s ease, background .18s ease, border-color .18s ease, box-shadow .18s ease;
++  position:relative; overflow:hidden;
++  box-shadow: 0 18px 50px rgba(0,0,0,.35);
++}
++.btn:hover{transform: translateY(-2px); background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.18); box-shadow: 0 26px 70px rgba(0,0,0,.45)}
++.btn--primary{border-color: rgba(34,211,238,.30);
++  background: linear-gradient(135deg, rgba(34,211,238,.22), rgba(124,58,237,.20));
++  box-shadow: 0 0 0 1px rgba(34,211,238,.10) inset, 0 12px 40px rgba(0,0,0,.35);
++}
++.btn--primary:hover{border-color: rgba(34,211,238,.45)}
++.btn--ghost{background: rgba(255,255,255,.03)}
++
++.hero__links{display:flex; gap:14px; flex-wrap:wrap; margin-top:6px}
++.link{color:var(--muted); text-decoration:none; font-size:13px; padding:8px 10px; border-radius:12px; border:1px solid transparent}
++.link:hover{color:var(--text); border-color: rgba(255,255,255,.10); background: rgba(255,255,255,.04)}
++.link__arrow{opacity:.75; margin-left:3px}
++
++.card{border:1px solid var(--border); border-radius:18px; padding:16px; background: rgba(255,255,255,.04);
++  box-shadow: 0 22px 70px rgba(0,0,0,.40);
++  opacity:0; transform: translateY(14px);
++  position:relative; overflow:hidden;
++  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease, background .18s ease;
++}
++.card--glass{backdrop-filter: blur(14px)}
++.card:hover{transform: translateY(-2px); box-shadow: 0 34px 90px rgba(0,0,0,.52); border-color: rgba(255,255,255,.18); background: rgba(255,255,255,.055)}
++.card--stack{margin-top:12px}
++.card__title{font-size:13px; color:var(--muted2); text-transform:uppercase; letter-spacing:.12em; margin-bottom:10px}
++
++.stats{display:grid; gap:10px}
++.stat{display:flex; justify-content:space-between; gap:14px; padding:10px 12px; border-radius:14px; background: rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08)}
++.stat__k{color:var(--muted); font-size:13px}
++.stat__v{font-weight:700; letter-spacing:.2px;
++  background: linear-gradient(135deg, rgba(34,211,238,.95), rgba(124,58,237,.95));
++  -webkit-background-clip:text; background-clip:text; color:transparent;
++}
++
++.section{padding:42px 0}
++.section--tight{padding:28px 0 52px}
++.section__head{display:flex; justify-content:space-between; gap:20px; align-items:end; margin-bottom:18px; flex-wrap:wrap}
++.h2{margin:0; font-size:22px; letter-spacing:-.2px}
++.h3{margin:0; font-size:16px; letter-spacing:-.2px}
++.muted{color:var(--muted); margin:0}
++
++.grid{display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap:14px}
++@media (max-width: 900px){.grid{grid-template-columns:1fr}}
++
++.project{transition: transform .22s ease, border-color .22s ease, background .22s ease}
++.project:hover{transform: translateY(-3px); border-color: rgba(255,255,255,.18); background: rgba(255,255,255,.06)}
++.project__desc{margin:10px 0 12px; color:var(--muted); line-height:1.6; font-size:14px}
++
++.chips{display:flex; flex-wrap:wrap; gap:8px}
++.chips--tight{gap:6px}
++.chip{display:inline-flex; padding:7px 10px; border-radius:999px; border:1px solid rgba(255,255,255,.10);
++  background: rgba(255,255,255,.04); color:var(--muted); font-size:12px; letter-spacing:.1px}
++.chip--soft{border-color: rgba(34,211,238,.20); background: rgba(34,211,238,.06)}
++
++.cta{display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap}
++.cta__actions{display:flex; gap:12px; flex-wrap:wrap}
++.footer{margin-top:16px; padding-top:10px; border-top:1px solid rgba(255,255,255,.08)}
++
++
++/* Cursor-follow "pour" glow (wow factor)
++   JS sets --mx/--my per element. */
++.pour:before{content:""; position:absolute; inset:-1px; border-radius:inherit; pointer-events:none;
++  background: radial-gradient(240px 240px at var(--mx, 50%) var(--my, 50%),
++    rgba(34,211,238,.26), rgba(124,58,237,.14) 35%, transparent 72%);
++  opacity:0;
++  transition: opacity .18s ease;
++  mix-blend-mode: screen;
++}
++.pour:after{content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none;
++  box-shadow: 0 0 0 1px rgba(255,255,255,.10) inset;
++  opacity:.7;
++}
++.pour:hover:before{opacity:1}
++
++/* stronger pour on buttons */
++.btn.pour:before{background: radial-gradient(280px 280px at var(--mx, 50%) var(--my, 50%),
++  rgba(244,114,182,.22), rgba(34,211,238,.20) 35%, transparent 74%);
++}
++
++/* reveal */
++.reveal{opacity:1 !important; transform: translateY(0) !important; transition: opacity .55s ease, transform .55s cubic-bezier(.2,.9,.2,1)}
++.hero__titleLine.reveal{transition-delay:.04s}
++.hero__tagline.reveal{transition-delay:.10s}
++.pill.reveal{transition-delay:.02s}
++.card.reveal{transition-delay:.08s}
++
++@media (prefers-reduced-motion: reduce){
++  .bg__mesh{animation:none}
++  .btn,.project{transition:none}
++  .reveal{transition:none}
++}

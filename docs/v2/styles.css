@@ -88,9 +88,11 @@ body{
   padding:11px 14px; border-radius:14px; border:1px solid var(--border);
   text-decoration:none; color:var(--text);
   background: rgba(255,255,255,.05);
-  transition: transform .18s ease, background .18s ease, border-color .18s ease;
+  transition: transform .18s ease, background .18s ease, border-color .18s ease, box-shadow .18s ease;
+  position:relative; overflow:hidden;
+  box-shadow: 0 18px 50px rgba(0,0,0,.35);
 }
-.btn:hover{transform: translateY(-1px); background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.16)}
+.btn:hover{transform: translateY(-2px); background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.18); box-shadow: 0 26px 70px rgba(0,0,0,.45)}
 .btn--primary{border-color: rgba(34,211,238,.30);
   background: linear-gradient(135deg, rgba(34,211,238,.22), rgba(124,58,237,.20));
   box-shadow: 0 0 0 1px rgba(34,211,238,.10) inset, 0 12px 40px rgba(0,0,0,.35);
@@ -104,10 +106,13 @@ body{
 .link__arrow{opacity:.75; margin-left:3px}
 
 .card{border:1px solid var(--border); border-radius:18px; padding:16px; background: rgba(255,255,255,.04);
-  box-shadow: 0 20px 60px rgba(0,0,0,.35);
+  box-shadow: 0 22px 70px rgba(0,0,0,.40);
   opacity:0; transform: translateY(14px);
+  position:relative; overflow:hidden;
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease, background .18s ease;
 }
 .card--glass{backdrop-filter: blur(14px)}
+.card:hover{transform: translateY(-2px); box-shadow: 0 34px 90px rgba(0,0,0,.52); border-color: rgba(255,255,255,.18); background: rgba(255,255,255,.055)}
 .card--stack{margin-top:12px}
 .card__title{font-size:13px; color:var(--muted2); text-transform:uppercase; letter-spacing:.12em; margin-bottom:10px}
 
@@ -142,6 +147,27 @@ body{
 .cta{display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap}
 .cta__actions{display:flex; gap:12px; flex-wrap:wrap}
 .footer{margin-top:16px; padding-top:10px; border-top:1px solid rgba(255,255,255,.08)}
+
+
+/* Cursor-follow "pour" glow (wow factor)
+   JS sets --mx/--my per element. */
+.pour:before{content:""; position:absolute; inset:-1px; border-radius:inherit; pointer-events:none;
+  background: radial-gradient(240px 240px at var(--mx, 50%) var(--my, 50%),
+    rgba(34,211,238,.26), rgba(124,58,237,.14) 35%, transparent 72%);
+  opacity:0;
+  transition: opacity .18s ease;
+  mix-blend-mode: screen;
+}
+.pour:after{content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.10) inset;
+  opacity:.7;
+}
+.pour:hover:before{opacity:1}
+
+/* stronger pour on buttons */
+.btn.pour:before{background: radial-gradient(280px 280px at var(--mx, 50%) var(--my, 50%),
+  rgba(244,114,182,.22), rgba(34,211,238,.20) 35%, transparent 74%);
+}
 
 /* reveal */
 .reveal{opacity:1 !important; transform: translateY(0) !important; transition: opacity .55s ease, transform .55s cubic-bezier(.2,.9,.2,1)}
